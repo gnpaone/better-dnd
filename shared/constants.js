@@ -88,7 +88,7 @@ export const PANEL_INDICATOR_OPTIONS = Object.freeze([
 ]);
 
 export const BANNER_ALIGNMENT_OPTIONS = Object.freeze([
-    { id: 'default', title: N_('Theme / Shell Default') },
+    { id: 'default', title: N_('Default') },
     { id: 'start', title: N_('Left') },
     { id: 'center', title: N_('Center') },
     { id: 'end', title: N_('Right') },

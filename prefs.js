@@ -204,7 +204,7 @@ export default class BetterDndPreferences extends ExtensionPreferences {
         );
 
         const keepMenuWithTwoRow = new Adw.SwitchRow({
-            title: _('Keep Dropdown Arrow With Two Modes'),
+            title: _('Keep Dropdown Arrow'),
             subtitle: _('Keep the expandable menu arrow on the button when Always Show in Fullscreen is enabled'),
         });
         settings.bind(
