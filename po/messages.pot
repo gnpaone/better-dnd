@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-31 11:46+0000\n"
+"POT-Creation-Date: 2026-12-31 11:55+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -116,11 +116,11 @@ msgid ""
 "Show a shortcut to GNOME Notifications Settings inside the dropdown menu"
 msgstr ""
 
-#: lib/notificationModeToggle.js:16 lib/notificationModeToggle.js:87
+#: lib/notificationModeToggle.js:19 lib/notificationModeToggle.js:87
 msgid "Notifications"
 msgstr ""
 
-#: lib/notificationModeToggle.js:17
+#: lib/notificationModeToggle.js:20
 msgid "Open notification mode menu"
 msgstr ""
 
@@ -140,27 +140,27 @@ msgstr ""
 msgid "Shown on desktop & in fullscreen"
 msgstr ""
 
-#: prefs/shortcutRow.js:11
+#: prefs/shortcutRow.js:14
 msgid "Toggle / Cycle Shortcut"
 msgstr ""
 
-#: prefs/shortcutRow.js:12
+#: prefs/shortcutRow.js:15
 msgid "Click to set a global shortcut, or use Backspace to clear"
 msgstr ""
 
-#: prefs/shortcutRow.js:21
+#: prefs/shortcutRow.js:24
 msgid "Disabled"
 msgstr ""
 
-#: prefs/shortcutRow.js:28
+#: prefs/shortcutRow.js:31
 msgid "Clear shortcut"
 msgstr ""
 
-#: prefs/shortcutRow.js:57
+#: prefs/shortcutRow.js:60
 msgid "Press New Shortcut"
 msgstr ""
 
-#: prefs/shortcutRow.js:58
+#: prefs/shortcutRow.js:61
 msgid "Press a key combination, Backspace to clear, or Escape to cancel."
 msgstr ""
 
