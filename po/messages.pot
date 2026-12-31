@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-31 16:58+0530\n"
+"POT-Creation-Date: 2026-12-31 11:46+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,150 +17,150 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: prefs.js:69
+#: prefs.js:67
 msgid "Settings"
 msgstr ""
 
-#: prefs.js:74
+#: prefs.js:72
 msgid "Notification Mode"
 msgstr ""
 
-#: prefs.js:75
+#: prefs.js:73
 msgid "Control notification visibility on the desktop and in fullscreen."
 msgstr ""
 
-#: prefs.js:79
+#: prefs.js:77
 msgid "Current Mode"
 msgstr ""
 
-#: prefs.js:80
+#: prefs.js:78
 msgid "Active notification state synced with the top-right button"
 msgstr ""
 
-#: prefs.js:125
+#: prefs.js:123
 msgid "Always Show Notifications in Fullscreen"
 msgstr ""
 
-#: prefs.js:126
+#: prefs.js:124
 msgid ""
 "Always show banners over fullscreen apps regardless of whether notifications "
 "are shown or hidden on the desktop"
 msgstr ""
 
-#: prefs.js:136
+#: prefs.js:134
 msgid "Main Button Click Action"
 msgstr ""
 
-#: prefs.js:146
+#: prefs.js:144
 msgid "Notification Behavior"
 msgstr ""
 
-#: prefs.js:150
+#: prefs.js:148
 msgid "Dismiss Active Banner When Hiding"
 msgstr ""
 
-#: prefs.js:151
+#: prefs.js:149
 msgid ""
 "Immediately hide any visible non-critical notification banner when switching "
 "to Hide Notifications"
 msgstr ""
 
-#: prefs.js:161
+#: prefs.js:159
 msgid "Show Notifications on Lock Screen"
 msgstr ""
 
-#: prefs.js:162
+#: prefs.js:160
 msgid "Synced directly with GNOME system notification settings"
 msgstr ""
 
-#: prefs.js:176
+#: prefs.js:174
 msgid "Advanced Settings"
 msgstr ""
 
-#: prefs.js:183
+#: prefs.js:181
 msgid "Styling & Appearance"
 msgstr ""
 
-#: prefs.js:189
+#: prefs.js:187
 msgid "Button Highlight Style"
 msgstr ""
 
-#: prefs.js:194
+#: prefs.js:192
 msgid "Top Bar Indicator Icon"
 msgstr ""
 
-#: prefs.js:201
+#: prefs.js:199
 msgid "Banner Horizontal Position"
 msgstr ""
 
-#: prefs.js:202
+#: prefs.js:200
 msgid "Horizontal alignment of popup notification banners"
 msgstr ""
 
-#: prefs.js:209
+#: prefs.js:207
 msgid "Keep Dropdown Arrow With Two Modes"
 msgstr ""
 
-#: prefs.js:210
+#: prefs.js:208
 msgid ""
 "Keep the expandable menu arrow on the button when Always Show in Fullscreen "
 "is enabled"
 msgstr ""
 
-#: prefs.js:226
+#: prefs.js:224
 msgid "Show System Notification Settings Link"
 msgstr ""
 
-#: prefs.js:227
+#: prefs.js:225
 msgid ""
 "Show a shortcut to GNOME Notifications Settings inside the dropdown menu"
 msgstr ""
 
-#: lib/notificationModeToggle.js:18 lib/notificationModeToggle.js:89
+#: lib/notificationModeToggle.js:16 lib/notificationModeToggle.js:87
 msgid "Notifications"
 msgstr ""
 
-#: lib/notificationModeToggle.js:19
+#: lib/notificationModeToggle.js:17
 msgid "Open notification mode menu"
 msgstr ""
 
-#: lib/notificationModeToggle.js:35
+#: lib/notificationModeToggle.js:33
 msgid "Better DND Settings"
 msgstr ""
 
-#: lib/notificationModeToggle.js:44
+#: lib/notificationModeToggle.js:42
 msgid "System Notification Settings"
 msgstr ""
 
-#: lib/notificationModeToggle.js:80
+#: lib/notificationModeToggle.js:78
 msgid "Hidden on desktop · Shown in fullscreen"
 msgstr ""
 
-#: lib/notificationModeToggle.js:81
+#: lib/notificationModeToggle.js:79
 msgid "Shown on desktop & in fullscreen"
 msgstr ""
 
-#: prefs/shortcutRow.js:12
+#: prefs/shortcutRow.js:11
 msgid "Toggle / Cycle Shortcut"
 msgstr ""
 
-#: prefs/shortcutRow.js:13
+#: prefs/shortcutRow.js:12
 msgid "Click to set a global shortcut, or use Backspace to clear"
 msgstr ""
 
-#: prefs/shortcutRow.js:22
+#: prefs/shortcutRow.js:21
 msgid "Disabled"
 msgstr ""
 
-#: prefs/shortcutRow.js:29
+#: prefs/shortcutRow.js:28
 msgid "Clear shortcut"
 msgstr ""
 
-#: prefs/shortcutRow.js:58
+#: prefs/shortcutRow.js:57
 msgid "Press New Shortcut"
 msgstr ""
 
-#: prefs/shortcutRow.js:59
+#: prefs/shortcutRow.js:58
 msgid "Press a key combination, Backspace to clear, or Escape to cancel."
 msgstr ""
 
