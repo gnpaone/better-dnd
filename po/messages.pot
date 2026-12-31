@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-31 11:55+0000\n"
+"POT-Creation-Date: 2026-12-31 12:05+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -98,7 +98,7 @@ msgid "Horizontal alignment of popup notification banners"
 msgstr ""
 
 #: prefs.js:207
-msgid "Keep Dropdown Arrow With Two Modes"
+msgid "Keep Dropdown Arrow"
 msgstr ""
 
 #: prefs.js:208
@@ -267,7 +267,7 @@ msgid "Hides the notification status icon from the top bar"
 msgstr ""
 
 #: shared/constants.js:91
-msgid "Theme / Shell Default"
+msgid "Default"
 msgstr ""
 
 #: shared/constants.js:92
