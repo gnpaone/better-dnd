@@ -1,0 +1,391 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-31 16:58+0530\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: prefs.js:69
+msgid "Settings"
+msgstr ""
+
+#: prefs.js:74
+msgid "Notification Mode"
+msgstr ""
+
+#: prefs.js:75
+msgid "Control notification visibility on the desktop and in fullscreen."
+msgstr ""
+
+#: prefs.js:79
+msgid "Current Mode"
+msgstr ""
+
+#: prefs.js:80
+msgid "Active notification state synced with the top-right button"
+msgstr ""
+
+#: prefs.js:125
+msgid "Always Show Notifications in Fullscreen"
+msgstr ""
+
+#: prefs.js:126
+msgid ""
+"Always show banners over fullscreen apps regardless of whether notifications "
+"are shown or hidden on the desktop"
+msgstr ""
+
+#: prefs.js:136
+msgid "Main Button Click Action"
+msgstr ""
+
+#: prefs.js:146
+msgid "Notification Behavior"
+msgstr ""
+
+#: prefs.js:150
+msgid "Dismiss Active Banner When Hiding"
+msgstr ""
+
+#: prefs.js:151
+msgid ""
+"Immediately hide any visible non-critical notification banner when switching "
+"to Hide Notifications"
+msgstr ""
+
+#: prefs.js:161
+msgid "Show Notifications on Lock Screen"
+msgstr ""
+
+#: prefs.js:162
+msgid "Synced directly with GNOME system notification settings"
+msgstr ""
+
+#: prefs.js:176
+msgid "Advanced Settings"
+msgstr ""
+
+#: prefs.js:183
+msgid "Styling & Appearance"
+msgstr ""
+
+#: prefs.js:189
+msgid "Button Highlight Style"
+msgstr ""
+
+#: prefs.js:194
+msgid "Top Bar Indicator Icon"
+msgstr ""
+
+#: prefs.js:201
+msgid "Banner Horizontal Position"
+msgstr ""
+
+#: prefs.js:202
+msgid "Horizontal alignment of popup notification banners"
+msgstr ""
+
+#: prefs.js:209
+msgid "Keep Dropdown Arrow With Two Modes"
+msgstr ""
+
+#: prefs.js:210
+msgid ""
+"Keep the expandable menu arrow on the button when Always Show in Fullscreen "
+"is enabled"
+msgstr ""
+
+#: prefs.js:226
+msgid "Show System Notification Settings Link"
+msgstr ""
+
+#: prefs.js:227
+msgid ""
+"Show a shortcut to GNOME Notifications Settings inside the dropdown menu"
+msgstr ""
+
+#: lib/notificationModeToggle.js:18 lib/notificationModeToggle.js:89
+msgid "Notifications"
+msgstr ""
+
+#: lib/notificationModeToggle.js:19
+msgid "Open notification mode menu"
+msgstr ""
+
+#: lib/notificationModeToggle.js:35
+msgid "Better DND Settings"
+msgstr ""
+
+#: lib/notificationModeToggle.js:44
+msgid "System Notification Settings"
+msgstr ""
+
+#: lib/notificationModeToggle.js:80
+msgid "Hidden on desktop · Shown in fullscreen"
+msgstr ""
+
+#: lib/notificationModeToggle.js:81
+msgid "Shown on desktop & in fullscreen"
+msgstr ""
+
+#: prefs/shortcutRow.js:12
+msgid "Toggle / Cycle Shortcut"
+msgstr ""
+
+#: prefs/shortcutRow.js:13
+msgid "Click to set a global shortcut, or use Backspace to clear"
+msgstr ""
+
+#: prefs/shortcutRow.js:22
+msgid "Disabled"
+msgstr ""
+
+#: prefs/shortcutRow.js:29
+msgid "Clear shortcut"
+msgstr ""
+
+#: prefs/shortcutRow.js:58
+msgid "Press New Shortcut"
+msgstr ""
+
+#: prefs/shortcutRow.js:59
+msgid "Press a key combination, Backspace to clear, or Escape to cancel."
+msgstr ""
+
+#: shared/constants.js:22
+msgid "Hide Notifications"
+msgstr ""
+
+#: shared/constants.js:23
+msgid "Hidden"
+msgstr ""
+
+#: shared/constants.js:25
+msgid "Suppress notification banners"
+msgstr ""
+
+#: shared/constants.js:28
+msgid "Show Notifications"
+msgstr ""
+
+#: shared/constants.js:29
+msgid "Shown"
+msgstr ""
+
+#: shared/constants.js:31
+msgid "Show notification banners normally on the desktop"
+msgstr ""
+
+#: shared/constants.js:34
+msgid "Show in Fullscreen"
+msgstr ""
+
+#: shared/constants.js:35
+msgid "Fullscreen"
+msgstr ""
+
+#: shared/constants.js:37
+msgid "Show notification banners even over fullscreen apps"
+msgstr ""
+
+#: shared/constants.js:44
+msgid "Toggle Modes"
+msgstr ""
+
+#: shared/constants.js:45
+msgid "Switches between Hide Notifications and your last active Show mode"
+msgstr ""
+
+#: shared/constants.js:49
+msgid "Cycle Modes"
+msgstr ""
+
+#: shared/constants.js:50
+msgid "Cycles through each available notification mode on every click"
+msgstr ""
+
+#: shared/constants.js:57
+msgid "Non-default Modes"
+msgstr ""
+
+#: shared/constants.js:58
+msgid "Highlighted in Hide Notifications and Show in Fullscreen"
+msgstr ""
+
+#: shared/constants.js:62
+msgid "Hide Only"
+msgstr ""
+
+#: shared/constants.js:63
+msgid "Highlighted only when notifications are hidden"
+msgstr ""
+
+#: shared/constants.js:67
+msgid "Show Only"
+msgstr ""
+
+#: shared/constants.js:68
+msgid "Highlighted in Show Notifications and Show in Fullscreen"
+msgstr ""
+
+#: shared/constants.js:75
+msgid "Hidden & Fullscreen Modes"
+msgstr ""
+
+#: shared/constants.js:76
+msgid ""
+"Shows muted bell when hidden and fullscreen icon when Show in Fullscreen is "
+"active"
+msgstr ""
+
+#: shared/constants.js:80
+msgid "Hidden Mode Only"
+msgstr ""
+
+#: shared/constants.js:81
+msgid "Shows muted bell icon only when Hide Notifications is active"
+msgstr ""
+
+#: shared/constants.js:85
+msgid "Never Show Icon"
+msgstr ""
+
+#: shared/constants.js:86
+msgid "Hides the notification status icon from the top bar"
+msgstr ""
+
+#: shared/constants.js:91
+msgid "Theme / Shell Default"
+msgstr ""
+
+#: shared/constants.js:92
+msgid "Left"
+msgstr ""
+
+#: shared/constants.js:93
+msgid "Center"
+msgstr ""
+
+#: shared/constants.js:94
+msgid "Right"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:6
+msgid "Current notification mode"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:7
+msgid "Active mode: 'hide', 'show', or 'fullscreen'."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:12
+msgid "Last active non-hidden notification mode"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:13
+msgid ""
+"Remembered show mode ('show' or 'fullscreen') restored when toggling out of "
+"Hide Notifications."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:18
+msgid "Always show notifications in fullscreen"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:19
+msgid ""
+"When enabled, notification banners always show in fullscreen regardless of "
+"whether desktop notifications are shown or hidden (Do Not Disturb), and the "
+"third 'Show in Fullscreen' option is removed from the Quick Settings button "
+"menu."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:24
+msgid "Keep dropdown menu arrow when two modes remain"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:25
+msgid ""
+"Keep the expandable dropdown arrow on the Quick Settings button even when "
+"Always Show in Fullscreen leaves only Hide and Show modes."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:30
+msgid "Main button click action"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:31
+msgid ""
+"Action when clicking the main button body: 'toggle' (Hide vs last Show mode) "
+"or 'cycle' (cycle through available modes)."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:36
+msgid "Quick Settings button highlight style"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:37
+msgid ""
+"Controls when the pill button appears highlighted: 'non-default' (Hide and "
+"Fullscreen), 'dnd' (Hide only), or 'active' (Show and Fullscreen)."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:42
+msgid "Top bar indicator icon behavior"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:43
+msgid ""
+"When to show an indicator icon in the top-right status area: 'hide-and-"
+"fullscreen', 'dnd-only', or 'never'."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:48
+msgid "Dismiss active banner when hiding notifications"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:49
+msgid ""
+"Immediately hide any currently displayed non-critical notification banner "
+"when switching to Hide Notifications."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:54
+msgid "Notification banner horizontal alignment"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:55
+msgid ""
+"Horizontal banner alignment on screen: 'default', 'start', 'center', or "
+"'end'."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:60
+msgid "Show GNOME Notification Settings link in menu"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:61
+msgid ""
+"Show a shortcut to GNOME Control Center Notifications inside the button "
+"dropdown menu."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:66
+msgid "Keyboard shortcut to toggle or cycle notification mode"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:67
+msgid "Global keybinding triggering the main notification button action."
+msgstr ""

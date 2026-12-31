@@ -1,0 +1,18 @@
+{
+  "uuid": "better-dnd@gnpaone.github.io",
+  "name": "Better DND",
+  "description": "Replaces the Quick Settings Do Not Disturb toggle with a selector for Hide Notifications, Show Notifications, and Show in Fullscreen, plus configurable notification preferences.",
+  "url": "https://github.com/gnpaone/better-dnd",
+  "gettext-domain": "better-dnd@gnpaone.github.io",
+  "settings-schema": "org.gnome.shell.extensions.better-dnd",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version-name": "1.0"
+}
