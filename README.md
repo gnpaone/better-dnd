@@ -29,7 +29,7 @@ gnome-extensions prefs better-dnd@gnpaone.github.io
 
 ### From GNOME Extensions
 
-[![Get it on GNOME Extensions](https://img.shields.io/badge/Get%20it%20on-GNOME%20Extensions-4A86CF?logo=gnome&logoColor=white)]() [![Gnome Extensions Version](https://img.shields.io/gnome-extensions/v/better-dnd%40gnpaone.github.io)]() [![Gnome Extensions Downloads](https://img.shields.io/gnome-extensions/dt/better-dnd%40gnpaone.github.io)]()
+[![Get it on GNOME Extensions](https://img.shields.io/badge/Get%20it%20on-GNOME%20Extensions-4A86CF?logo=gnome&logoColor=white)](https://extensions.gnome.org/extension/12569/better-dnd) [![Gnome Extensions Version](https://img.shields.io/gnome-extensions/v/better-dnd%40gnpaone.github.io)](https://extensions.gnome.org/extension/12569/better-dnd) [![Gnome Extensions Downloads](https://img.shields.io/gnome-extensions/dt/better-dnd%40gnpaone.github.io)](https://extensions.gnome.org/extension/12569/better-dnd)
 
 
 ## Translations
