@@ -94,6 +94,33 @@ export const BANNER_ALIGNMENT_OPTIONS = Object.freeze([
     { id: 'end', title: N_('Right') },
 ]);
 
+export const MAX_TIMER_MINUTES = 6000; // 100 hours
+
+export const TimerBehavior = Object.freeze({
+    LAST_USED: 'last-used',
+    MANUAL: 'manual',
+});
+
+export const TIMER_BEHAVIOR_OPTIONS = Object.freeze([
+    {
+        id: TimerBehavior.LAST_USED,
+        title: N_('Last Used'),
+        subtitle: N_('Switches to your last used mode during timer, then reverts'),
+    },
+    {
+        id: TimerBehavior.MANUAL,
+        title: N_('Manual'),
+        subtitle: N_('Switch to during timer, then revert to after timer ends'),
+    },
+]);
+
+export const TIMER_ICON_NAMES = Object.freeze([
+    'better-dnd-timer-short-symbolic',
+    'better-dnd-timer-medium-symbolic',
+    'better-dnd-timer-long-symbolic',
+    'better-dnd-timer-infinite-symbolic',
+]);
+
 /**
  * Resolve available modes given the always-show-fullscreen preference.
  *
@@ -117,4 +144,77 @@ export function normalizeMode(mode, alwaysFullscreen) {
     if (alwaysFullscreen && mode === NotificationMode.FULLSCREEN)
         return NotificationMode.SHOW;
     return mode;
+}
+
+/**
+ * Ensure timer target and after-expiry modes are valid and distinct.
+ *
+ * @param {string} targetMode
+ * @param {string} afterMode
+ * @param {boolean} alwaysFullscreen
+ * @returns {{ targetMode: string, afterMode: string }}
+ */
+export function normalizeTimerModes(targetMode, afterMode, alwaysFullscreen) {
+    const validModes = getAvailableModes(alwaysFullscreen);
+    const normalizedTarget = normalizeMode(targetMode, alwaysFullscreen);
+    let normalizedAfter = normalizeMode(afterMode, alwaysFullscreen);
+
+    if (normalizedAfter === normalizedTarget) {
+        normalizedAfter = validModes.find(m => m !== normalizedTarget) ??
+            NotificationMode.SHOW;
+    }
+
+    return {
+        targetMode: normalizedTarget,
+        afterMode: normalizedAfter,
+    };
+}
+
+/**
+ * Format remaining seconds as MM:SS or HH:MM:SS.
+ *
+ * @param {number} totalSeconds
+ * @returns {string}
+ */
+export function formatCountdown(totalSeconds) {
+    const clamped = Math.max(0, Math.floor(totalSeconds));
+    const hours = Math.floor(clamped / 3600);
+    const minutes = Math.floor((clamped % 3600) / 60);
+    const seconds = clamped % 60;
+    const mm = String(minutes).padStart(2, '0');
+    const ss = String(seconds).padStart(2, '0');
+    if (hours > 0)
+        return `${String(hours).padStart(2, '0')}:${mm}:${ss}`;
+    return `${mm}:${ss}`;
+}
+
+/**
+ * Format a duration in seconds into a concise readable label.
+ *
+ * @param {number} durationSeconds
+ * @param {Function} translate
+ * @returns {string}
+ */
+export function formatDurationLabel(durationSeconds, translate = s => s) {
+    if (!durationSeconds || durationSeconds <= 0)
+        return translate(N_('Infinite'));
+
+    const hours = Math.floor(durationSeconds / 3600);
+    const minutes = Math.floor((durationSeconds % 3600) / 60);
+    const parts = [];
+
+    if (hours === 1)
+        parts.push(translate(N_('1 hour')));
+    else if (hours > 1)
+        parts.push(`${hours} ${translate(N_('hours'))}`);
+
+    if (minutes === 1)
+        parts.push(translate(N_('1 minute')));
+    else if (minutes > 1)
+        parts.push(`${minutes} ${translate(N_('minutes'))}`);
+
+    if (parts.length === 0)
+        parts.push(`${durationSeconds}s`);
+
+    return parts.join(' ');
 }

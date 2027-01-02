@@ -11,9 +11,11 @@ build:
 		--force \
 		--podir=po \
 		--gettext-domain=$(UUID) \
+		--extra-source=icons \
 		--extra-source=lib \
 		--extra-source=prefs \
 		--extra-source=shared \
+		--extra-source=stylesheet.css \
 		--extra-source=LICENSE
 
 install: build

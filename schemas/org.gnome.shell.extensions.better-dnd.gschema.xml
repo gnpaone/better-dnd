@@ -66,5 +66,41 @@
       <summary>Keyboard shortcut to toggle or cycle notification mode</summary>
       <description>Global keybinding triggering the main notification button action.</description>
     </key>
+
+    <key name="timer-enabled" type="b">
+      <default>true</default>
+      <summary>Enable mode timer</summary>
+      <description>Show timer presets in the Quick Settings notification menu to temporarily switch modes.</description>
+    </key>
+
+    <key name="timer-behavior" type="s">
+      <default>'last-used'</default>
+      <summary>Timer mode selection behavior</summary>
+      <description>Whether the timer switches to the last used mode ('last-used') or explicit manual modes ('manual').</description>
+    </key>
+
+    <key name="timer-target-mode" type="s">
+      <default>'hide'</default>
+      <summary>Mode activated while timer runs</summary>
+      <description>Notification mode active during the countdown ('hide', 'show', or 'fullscreen').</description>
+    </key>
+
+    <key name="timer-after-mode" type="s">
+      <default>'show'</default>
+      <summary>Mode switched to when timer finishes</summary>
+      <description>Notification mode applied automatically once the countdown expires.</description>
+    </key>
+
+    <key name="timer-duration-list" type="ai">
+      <default>[900, 1800, 3600]</default>
+      <summary>Timer preset durations in seconds</summary>
+      <description>Three duration presets (short, medium, long) in seconds for the Quick Settings timer row.</description>
+    </key>
+
+    <key name="timer-active-duration" type="i">
+      <default>0</default>
+      <summary>Active timer duration in seconds</summary>
+      <description>Currently selected timer duration in seconds; 0 means Infinite (no timer).</description>
+    </key>
   </schema>
 </schemalist>

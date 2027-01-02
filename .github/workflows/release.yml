@@ -49,9 +49,11 @@ jobs:
           gettext-domain: better-dnd@gnpaone.github.io
           force: true
           extra-source: |
+            icons
             lib
             prefs
             shared
+            stylesheet.css
             LICENSE
           username: ${{ secrets.EGO_USERNAME }}
           password: ${{ secrets.EGO_PASSWORD }}

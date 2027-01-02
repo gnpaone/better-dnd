@@ -3,6 +3,7 @@ import Gio from 'gi://Gio';
 import Gtk from 'gi://Gtk';
 import { ExtensionPreferences, gettext as _ } from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
 import { ShortcutRow } from './prefs/shortcutRow.js';
+import { createTimerRow } from './prefs/timerGroup.js';
 import {
     BANNER_ALIGNMENT_OPTIONS,
     CLICK_BEHAVIOR_OPTIONS,
@@ -144,6 +145,9 @@ export default class BetterDndPreferences extends ExtensionPreferences {
             title: _('Notification Behavior'),
         });
 
+        const { row: timerRow, cleanup: cleanupTimer } = createTimerRow(settings);
+        cleanups.push(cleanupTimer);
+
         const dismissOnHideRow = new Adw.SwitchRow({
             title: _('Dismiss Active Banner When Hiding'),
             subtitle: _('Immediately hide any visible non-critical notification banner when switching to Hide Notifications'),
@@ -166,6 +170,7 @@ export default class BetterDndPreferences extends ExtensionPreferences {
             Gio.SettingsBindFlags.DEFAULT
         );
 
+        behaviorGroup.add(timerRow);
         behaviorGroup.add(dismissOnHideRow);
         behaviorGroup.add(lockScreenRow);
         page.add(behaviorGroup);

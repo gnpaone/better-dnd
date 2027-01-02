@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icons/better-dnd.png" width="96" height="96" alt="Better DND icon">
+  <img src="assets/better-dnd.png" width="96" height="96" alt="Better DND icon">
 </p>
 
 # Better DND
@@ -10,6 +10,7 @@ Replaces GNOME's Quick Settings **Do Not Disturb** button with a multi-mode noti
 
 - Switch between hiding notifications, showing them on the desktop, or allowing them over fullscreen apps right from Quick Settings
 - Optionally always allow notifications in fullscreen even while desktop notifications are muted, simplifying the menu down to two modes
+- Set a quick timer to switch modes temporarily and automatically revert when time runs out
 - Manage GNOME Shell's not-so-obvious notification settings
 
 ## Installation

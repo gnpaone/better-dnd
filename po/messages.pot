@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-31 12:05+0000\n"
+"POT-Creation-Date: 2027-01-02 21:13+0530\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,126 +17,134 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: prefs.js:67
+#: prefs.js:68
 msgid "Settings"
 msgstr ""
 
-#: prefs.js:72
+#: prefs.js:73
 msgid "Notification Mode"
 msgstr ""
 
-#: prefs.js:73
+#: prefs.js:74
 msgid "Control notification visibility on the desktop and in fullscreen."
 msgstr ""
 
-#: prefs.js:77
+#: prefs.js:78
 msgid "Current Mode"
 msgstr ""
 
-#: prefs.js:78
+#: prefs.js:79
 msgid "Active notification state synced with the top-right button"
 msgstr ""
 
-#: prefs.js:123
+#: prefs.js:124
 msgid "Always Show Notifications in Fullscreen"
 msgstr ""
 
-#: prefs.js:124
+#: prefs.js:125
 msgid ""
 "Always show banners over fullscreen apps regardless of whether notifications "
 "are shown or hidden on the desktop"
 msgstr ""
 
-#: prefs.js:134
+#: prefs.js:135
 msgid "Main Button Click Action"
 msgstr ""
 
-#: prefs.js:144
+#: prefs.js:145
 msgid "Notification Behavior"
 msgstr ""
 
-#: prefs.js:148
+#: prefs.js:152
 msgid "Dismiss Active Banner When Hiding"
 msgstr ""
 
-#: prefs.js:149
+#: prefs.js:153
 msgid ""
 "Immediately hide any visible non-critical notification banner when switching "
 "to Hide Notifications"
 msgstr ""
 
-#: prefs.js:159
+#: prefs.js:163
 msgid "Show Notifications on Lock Screen"
 msgstr ""
 
-#: prefs.js:160
+#: prefs.js:164
 msgid "Synced directly with GNOME system notification settings"
 msgstr ""
 
-#: prefs.js:174
+#: prefs.js:179
 msgid "Advanced Settings"
 msgstr ""
 
-#: prefs.js:181
+#: prefs.js:186
 msgid "Styling & Appearance"
 msgstr ""
 
-#: prefs.js:187
+#: prefs.js:192
 msgid "Button Highlight Style"
 msgstr ""
 
-#: prefs.js:192
+#: prefs.js:197
 msgid "Top Bar Indicator Icon"
 msgstr ""
 
-#: prefs.js:199
+#: prefs.js:204
 msgid "Banner Horizontal Position"
 msgstr ""
 
-#: prefs.js:200
+#: prefs.js:205
 msgid "Horizontal alignment of popup notification banners"
 msgstr ""
 
-#: prefs.js:207
+#: prefs.js:212
 msgid "Keep Dropdown Arrow"
 msgstr ""
 
-#: prefs.js:208
+#: prefs.js:213
 msgid ""
 "Keep the expandable menu arrow on the button when Always Show in Fullscreen "
 "is enabled"
 msgstr ""
 
-#: prefs.js:224
+#: prefs.js:229
 msgid "Show System Notification Settings Link"
 msgstr ""
 
-#: prefs.js:225
+#: prefs.js:230
 msgid ""
 "Show a shortcut to GNOME Notifications Settings inside the dropdown menu"
 msgstr ""
 
-#: lib/notificationModeToggle.js:19 lib/notificationModeToggle.js:87
+#: lib/notificationModeToggle.js:27 lib/notificationModeToggle.js:199
 msgid "Notifications"
 msgstr ""
 
-#: lib/notificationModeToggle.js:20
+#: lib/notificationModeToggle.js:28
 msgid "Open notification mode menu"
 msgstr ""
 
-#: lib/notificationModeToggle.js:33
-msgid "Better DND Settings"
-msgstr ""
-
-#: lib/notificationModeToggle.js:42
-msgid "System Notification Settings"
+#: lib/notificationModeToggle.js:64 shared/constants.js:200
+msgid "Infinite"
 msgstr ""
 
 #: lib/notificationModeToggle.js:78
+msgid "Better DND Settings"
+msgstr ""
+
+#: lib/notificationModeToggle.js:87
+msgid "System Notification Settings"
+msgstr ""
+
+#: lib/notificationModeToggle.js:172
+msgid "No timer (Infinite)"
+msgstr ""
+
+#: lib/notificationModeToggle.js:184
 msgid "Hidden on desktop · Shown in fullscreen"
 msgstr ""
 
-#: lib/notificationModeToggle.js:79
+#: lib/notificationModeToggle.js:185
 msgid "Shown on desktop & in fullscreen"
 msgstr ""
 
@@ -162,6 +170,30 @@ msgstr ""
 
 #: prefs/shortcutRow.js:61
 msgid "Press a key combination, Backspace to clear, or Escape to cancel."
+msgstr ""
+
+#: prefs/timerGroup.js:43
+msgid "Minutes (1–6000)"
+msgstr ""
+
+#: prefs/timerGroup.js:104
+msgid "Use Timer"
+msgstr ""
+
+#: prefs/timerGroup.js:105
+msgid "Temporarily switch notification mode for a set duration"
+msgstr ""
+
+#: prefs/timerGroup.js:138
+msgid "Timer Mode"
+msgstr ""
+
+#: prefs/timerGroup.js:309
+msgid "Timer Durations (minutes)"
+msgstr ""
+
+#: prefs/timerGroup.js:310
+msgid "Three quick durations up to 6000 min (100 hours)"
 msgstr ""
 
 #: shared/constants.js:22
@@ -282,6 +314,40 @@ msgstr ""
 msgid "Right"
 msgstr ""
 
+#: shared/constants.js:107
+msgid "Last Used"
+msgstr ""
+
+#: shared/constants.js:108
+msgid ""
+"Switches to your last used mode (or next button mode) during timer, then "
+"reverts"
+msgstr ""
+
+#: shared/constants.js:112
+msgid "Manual"
+msgstr ""
+
+#: shared/constants.js:113
+msgid "Switch to during timer, then revert to after timer ends"
+msgstr ""
+
+#: shared/constants.js:207
+msgid "1 hour"
+msgstr ""
+
+#: shared/constants.js:209
+msgid "hours"
+msgstr ""
+
+#: shared/constants.js:212
+msgid "1 minute"
+msgstr ""
+
+#: shared/constants.js:214
+msgid "minutes"
+msgstr ""
+
 #: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:6
 msgid "Current notification mode"
 msgstr ""
@@ -388,4 +454,61 @@ msgstr ""
 
 #: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:67
 msgid "Global keybinding triggering the main notification button action."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:72
+msgid "Enable mode timer"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:73
+msgid ""
+"Show timer presets in the Quick Settings notification menu to temporarily "
+"switch modes."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:78
+msgid "Timer mode selection behavior"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:79
+msgid ""
+"Whether the timer switches to the last used mode ('last-used') or explicit "
+"manual modes ('manual')."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:84
+msgid "Mode activated while timer runs"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:85
+msgid ""
+"Notification mode active during the countdown ('hide', 'show', or "
+"'fullscreen')."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:90
+msgid "Mode switched to when timer finishes"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:91
+msgid "Notification mode applied automatically once the countdown expires."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:96
+msgid "Timer preset durations in seconds"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:97
+msgid ""
+"Three duration presets (short, medium, long) in seconds for the Quick "
+"Settings timer row."
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:102
+msgid "Active timer duration in seconds"
+msgstr ""
+
+#: schemas/org.gnome.shell.extensions.better-dnd.gschema.xml:103
+msgid ""
+"Currently selected timer duration in seconds; 0 means Infinite (no timer)."
 msgstr ""

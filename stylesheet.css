@@ -1,0 +1,21 @@
+.better-dnd-timer-container {
+    padding: 2px 4px 0;
+    spacing: 4px;
+}
+
+.better-dnd-timer-row {
+    spacing: 8px;
+}
+
+.quick-toggle.button.better-dnd-timer-button {
+    min-width: auto;
+    max-width: auto;
+    min-height: 0;
+    border-radius: 999px;
+    padding: 8px 10px;
+}
+
+.better-dnd-timer-caption {
+    font-size: 0.85em;
+    opacity: 0.78;
+}
