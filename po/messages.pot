@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2027-01-02 21:13+0530\n"
+"POT-Creation-Date: 2027-01-02 16:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -116,35 +116,35 @@ msgid ""
 "Show a shortcut to GNOME Notifications Settings inside the dropdown menu"
 msgstr ""
 
-#: lib/notificationModeToggle.js:27 lib/notificationModeToggle.js:199
+#: lib/notificationModeToggle.js:25 lib/notificationModeToggle.js:197
 msgid "Notifications"
 msgstr ""
 
-#: lib/notificationModeToggle.js:28
+#: lib/notificationModeToggle.js:26
 msgid "Open notification mode menu"
 msgstr ""
 
-#: lib/notificationModeToggle.js:64 shared/constants.js:200
+#: lib/notificationModeToggle.js:62 shared/constants.js:200
 msgid "Infinite"
 msgstr ""
 
-#: lib/notificationModeToggle.js:78
+#: lib/notificationModeToggle.js:76
 msgid "Better DND Settings"
 msgstr ""
 
-#: lib/notificationModeToggle.js:87
+#: lib/notificationModeToggle.js:85
 msgid "System Notification Settings"
 msgstr ""
 
-#: lib/notificationModeToggle.js:172
+#: lib/notificationModeToggle.js:170
 msgid "No timer (Infinite)"
 msgstr ""
 
-#: lib/notificationModeToggle.js:184
+#: lib/notificationModeToggle.js:182
 msgid "Hidden on desktop · Shown in fullscreen"
 msgstr ""
 
-#: lib/notificationModeToggle.js:185
+#: lib/notificationModeToggle.js:183
 msgid "Shown on desktop & in fullscreen"
 msgstr ""
 
@@ -172,27 +172,27 @@ msgstr ""
 msgid "Press a key combination, Backspace to clear, or Escape to cancel."
 msgstr ""
 
-#: prefs/timerGroup.js:43
+#: prefs/timerGroup.js:41
 msgid "Minutes (1–6000)"
 msgstr ""
 
-#: prefs/timerGroup.js:104
+#: prefs/timerGroup.js:102
 msgid "Use Timer"
 msgstr ""
 
-#: prefs/timerGroup.js:105
+#: prefs/timerGroup.js:103
 msgid "Temporarily switch notification mode for a set duration"
 msgstr ""
 
-#: prefs/timerGroup.js:138
+#: prefs/timerGroup.js:136
 msgid "Timer Mode"
 msgstr ""
 
-#: prefs/timerGroup.js:309
+#: prefs/timerGroup.js:307
 msgid "Timer Durations (minutes)"
 msgstr ""
 
-#: prefs/timerGroup.js:310
+#: prefs/timerGroup.js:308
 msgid "Three quick durations up to 6000 min (100 hours)"
 msgstr ""
 
@@ -319,9 +319,7 @@ msgid "Last Used"
 msgstr ""
 
 #: shared/constants.js:108
-msgid ""
-"Switches to your last used mode (or next button mode) during timer, then "
-"reverts"
+msgid "Switches to your last used mode during timer, then reverts"
 msgstr ""
 
 #: shared/constants.js:112
